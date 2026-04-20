@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>TwiXHotel — Hotel Management as SaaS</title>
+  <meta name="description" content="Simplify your hotel business with our innovative software. Optimize processes, enhance guest satisfaction, and unlock success.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800&family=DM+Sans:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <style>
+    /* Index-specific layout helpers */
+    .features-grid-2{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+    .features-grid-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;margin-top:20px}
+    .feat-card{background:var(--white);border:1px solid var(--gray-200);border-radius:var(--r-lg);padding:32px;transition:var(--t);position:relative;overflow:hidden}
+    .feat-card::before{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--brown),var(--gold));transform:scaleX(0);transform-origin:left;transition:var(--t)}
+    .feat-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:rgba(202,160,92,.2)}
+    .feat-card:hover::before{transform:scaleX(1)}
+    .feat-card-img{width:100%;border-radius:var(--r-md);margin-bottom:20px;aspect-ratio:16/9;object-fit:contain;background:linear-gradient(135deg,var(--ivory-dark),var(--gray-200));padding:12px}
+    .feat-card-title{font-family:var(--ff-display);font-size:18px;font-weight:700;color:var(--text-dark);margin-bottom:8px}
+    .feat-card-desc{font-size:13.5px;color:var(--text-light);line-height:1.7}
+    @media(max-width:860px){.features-grid-2,.features-grid-3{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+
+<div id="navbar-placeholder"></div>
+
+<!-- ══════════════════════════════════════════════════════
+     HERO
+══════════════════════════════════════════════════════ -->
+<section class="hero" id="home">
+  <div class="hero-dots"></div>
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">🏨 Trusted by 500+ Hotels Worldwide</div>
+        <h1 class="hero-title">
+          Simplify Your Hotel Business with Our
+          <span class="accent"> Innovative Software</span>
+        </h1>
+        <p class="hero-sub">
+          Experience the future of hotel management with our powerful software.
+          Optimize processes, enhance guest satisfaction, and unlock success.
+        </p>
+        <div class="hero-actions">
+          <a href="register.html" class="btn btn-gold">Get Started</a>
+          <a href="register.html" class="btn btn-ghost">Start Free Trial</a>
+        </div>
+        
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="hero-stat-val">500+</div>
+            <div class="hero-stat-lbl">Hotels Using</div>
+          </div>
+          <div class="stat-item">
+            <div class="hero-stat-val">14</div>
+            <div class="hero-stat-lbl">Days Free Trial</div>
+          </div>
+          <div class="stat-item">
+            <div class="hero-stat-val">99.9%</div>
+            <div class="hero-stat-lbl">Uptime SLA</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+   <div class="hero-bottom-img">
+  <div class="swiper myHeroSwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <img src="/assets/img/slide/slide1.png" alt="Hotel 1">
+      </div>
+      <div class="swiper-slide">
+        <img src="/assets/img/slide/slide2.png" alt="Dashboard">
+      </div>
+      <div class="swiper-slide">
+        <img src="/assets/img/slide/slide3.png" alt="Hotel 1">
+      </div>
+      <div class="swiper-slide">
+        <img src="/assets/img/slide/slide1.png" alt="Dashboard">
+      </div>
+      <div class="swiper-slide">
+        <img src="/assets/img/slide/slide2.png" alt="Hotel 1">
+      </div>
+      <div class="swiper-slide">
+        <img src="/assets/img/slide/slide3.png" alt="Hotel 1">
+      </div>
+    </div>
+  </div>
+</div>
+  </div>
+</section>
+<!-- ══════════════════════════════════════════════════════
+     HIGHLIGHTED FEATURES
+══════════════════════════════════════════════════════ -->
+<section class="features-section section" id="features">
+  <div class="container">
+    <div class="features-header reveal">
+      <div class="sub-label">Core Features</div>
+      <h2 class="section-title">Everything You Need to <span class="hi">Grow Your Business</span></h2>
+      <div class="s-divider"></div>
+      <p class="section-sub" style="margin:0 auto">Our features are designed to simplify every part of hotel management. From bookings to guest services, we focus on giving a great experience.</p>
+    </div>
+
+    <!-- Top 2 big cards -->
+    <div class="features-grid-2" id="feat-top-grid"></div>
+    <!-- Bottom 4 cards -->
+    <div class="features-grid-3" id="feat-bottom-grid"></div>
+
+    <div class="features-grid-3" id="feat-last-grid"></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════
+     BENEFITS
+══════════════════════════════════════════════════════ -->
+<section class="benefits-section section" id="benefits">
+  <div class="container">
+    <div class="benefits-inner">
+      <div class="benefits-left reveal-left">
+        <div class="sub-label" style="color:var(--gold-light)">Why Choose Us</div>
+        <h2 class="benefits-title">Benefits of Our <span style="color:var(--gold-light)">Software</span></h2>
+        <p class="benefits-sub">Achieve seamless operations and outstanding guest satisfaction with our reliable software solution.</p>
+        <div class="benefits-list" id="benefits-list"></div>
+      </div>
+      <div class="benefits-right reveal-right">
+        <div class="benefits-img">
+          <img src="assets/img/misc/benefits.png" alt="Benefits"
+            onerror="this.src='https://placehold.co/540x400/2a2a2a/caa05c?text=Hotel+Management'">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════
+     INNOVATIONS
+══════════════════════════════════════════════════════ -->
+<section class="innovations-section section" id="innovations">
+  <div class="container">
+    <div class="tc reveal">
+      <div class="sub-label">Full Feature Set</div>
+      <h2 class="section-title">Dive Into Our Impressive <span class="hi">Hotel Innovations</span></h2>
+      <div class="s-divider"></div>
+      <p class="section-sub">Explore our suite of features tailored to meet your needs. Discover how our software enhances efficiency and elevates guest experiences, ensuring excellence in every aspect of hotel management.</p>
+    </div>
+    <div class="inno-grid" id="inno-grid"></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════
+     TEMPLATES
+══════════════════════════════════════════════════════ -->
+<section class="templates-section section" id="templates">
+  <div class="container">
+    <div class="tc reveal">
+      <div class="sub-label" style="color:var(--gold-light)">Ready-Made Designs</div>
+      <h2 class="section-title" style="color:var(--white)">Choose Your Website's <span style="color:var(--gold)">Template</span></h2>
+      <div class="s-divider"></div>
+      <p class="section-sub" style="color:rgba(255,255,255,.5)">Select from our expertly crafted hotel website templates and give your property the polished online presence it deserves.</p>
+    </div>
+    <div class="templates-grid" id="templates-grid"></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════
+     PRICING
+══════════════════════════════════════════════════════ -->
+<section class="pricing-section section" id="pricing">
+  <div class="container">
+    <div class="tc reveal">
+      <div class="sub-label">Billing Options</div>
+      <h2 class="section-title">Choose Our <span class="hi">Billing Cycle</span></h2>
+      <div class="s-divider"></div>
+      <p class="section-sub">With our customizable billing cycles, you can optimize cash flow and streamline your financial processes effortlessly.</p>
+    </div>
+    <div class="pricing-grid" id="pricing-grid"></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════
+     FREE TRIAL CTA
+══════════════════════════════════════════════════════ -->
+<section class="trial-section">
+  <div class="container">
+    <div class="trial-inner">
+      <div>
+        <div class="sub-label" style="color:var(--gold-light)">Limited Time Offer</div>
+        <h2 class="trial-title">Try It for <span style="color:var(--gold-light)">Free</span></h2>
+        <p class="trial-sub">Uncover excellence in hotel management. Experience the innovation in hotel management.</p>
+        <div style="margin-top:28px">
+          <a href="register.html" class="btn btn-gold" style="padding:14px 36px;font-size:15px">Try 14 Days Free Trial</a>
+        </div>
+      </div>
+      <div class="trial-img reveal-right">
+        <img src="assets/img/misc/cta-illustration.png" alt="Free Trial"
+          onerror="this.src='https://placehold.co/280x220/543d2a/caa05c?text=Free+Trial'">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════
+     HOW TO START
+══════════════════════════════════════════════════════ -->
+<section class="steps-section section" id="howtostart">
+  <div class="container">
+    <div class="tc reveal">
+      <div class="sub-label">Get Up & Running</div>
+      <h2 class="section-title">How to <span class="hi">Start?</span></h2>
+      <div class="s-divider"></div>
+      <p class="section-sub">Embark on your hotel management journey with ease by following these simple steps.</p>
+    </div>
+    <div class="steps-list" id="steps-list"></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════
+     REVIEWS
+══════════════════════════════════════════════════════ -->
+<section class="reviews-section section" id="reviews">
+  <div class="container">
+    <div class="tc reveal">
+      <div class="sub-label" style="color:var(--gold-light)">Testimonials</div>
+      <h2 class="section-title" style="color:var(--white)">Customer <span style="color:var(--gold)">Review</span></h2>
+      <div class="s-divider"></div>
+      <p class="section-sub" style="color:rgba(255,255,255,.45)">Explore reviews from our satisfied customers, sharing their experiences and insights on how our software has revolutionized their hotel management processes.</p>
+    </div>
+    <div class="reviews-grid" id="reviews-grid"></div>
+  </div>
+</section>
+
+<div id="newsletter-placeholder"></div>
+<div id="footer-placeholder"></div>
+
+<!-- SCRIPTS -->
+<script src="data/data.js"></script>
+<script src="js/main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+
+ document.addEventListener('DOMContentLoaded', () => {
+  // 1. Initialize Swiper Slider
+const swiper = new Swiper('.myHeroSwiper', {
+  loop: true,
+  centeredSlides: true,
+  speed: 1000,
+  autoplay: {
+    delay: 3000,
+    disableOnInteraction: false,
+  },
+  
+  // The 'Coverflow' effect handles the scaling and centering perfectly
+  effect: 'coverflow',
+  grabCursor: true,
+  slidesPerView: 3, // Forces exactly 3 images to be visible
+  
+  coverflowEffect: {
+    rotate: 0,            // No rotation
+    stretch: 0,           // No extra stretching
+    depth: 100,           // Pushes side images back
+    modifier: 1,          // Effect multiplier
+    slideShadows: false,  // Set to true if you want shadows on side images
+  },
+
+  breakpoints: {
+    0: {
+      slidesPerView: 1,   // 1 image on mobile
+    },
+    768: {
+      slidesPerView: 3,   // Exactly 3 on desktop
+    }
+  }
+});
+  // 2. Build UI from data.js
+  buildFeatures();
+  buildBenefits();
+  buildInnovations();
+  buildTemplates();
+  buildPricing();
+  buildSteps();
+  buildReviews();
+
+  // 3. Kick off scroll animations
+  setTimeout(initReveal, 150);
+});
+function buildFeatures() {
+  const items = TH.highlighted_features.items;
+
+  // 🔥 Row 1 → 2 BIG
+  document.getElementById('feat-top-grid').innerHTML = items.slice(0,2).map((f,i) => `
+    <div class="feat-card reveal" style="transition-delay:${i*.1}s">
+      <img class="feat-card-img" src="${f.img}" alt="${f.title}"
+        onerror="this.src='https://placehold.co/520x292/F0E8D5/70533a?text=${encodeURIComponent(f.title)}'">
+      <div class="feat-card-title">${f.title}</div>
+      <div class="feat-card-desc">${f.desc}</div>
+    </div>
+  `).join('');
+
+  // 🔥 Row 2 → next 3
+  document.getElementById('feat-bottom-grid').innerHTML = items.slice(2,5).map((f,i) => `
+    <div class="feat-card reveal" style="transition-delay:${i*.08}s">
+      <img class="feat-card-img" src="${f.img}" alt="${f.title}">
+      <div class="feat-card-title">${f.title}</div>
+      <div class="feat-card-desc">${f.desc}</div>
+    </div>
+  `).join('');
+
+  // 🔥 Row 3 → next 3
+  document.getElementById('feat-last-grid').innerHTML = items.slice(5,8).map((f,i) => `
+    <div class="feat-card reveal" style="transition-delay:${i*.08}s">
+      <img class="feat-card-img" src="${f.img}" alt="${f.title}">
+      <div class="feat-card-title">${f.title}</div>
+      <div class="feat-card-desc">${f.desc}</div>
+    </div>
+  `).join('');
+}
+
+/* ── Benefits ── */
+function buildBenefits() {
+  document.getElementById('benefits-list').innerHTML = TH.benefits.list.map((item, i) => `
+    <div class="benefit-item reveal" style="transition-delay:${i*.07}s">
+      <div class="benefit-check">✓</div>
+      <span class="benefit-text">${item}</span>
+    </div>`).join('');
+}
+
+/* ── Innovations ── */
+function buildInnovations() {
+  document.getElementById('inno-grid').innerHTML = TH.innovations.items.map((item, i) => `
+    <div class="inno-card reveal" style="transition-delay:${(i%3)*.1}s">
+      <div class="inno-icon">${item.icon}</div>
+      <div class="inno-title">${item.title}</div>
+      <div class="inno-desc">${item.desc}</div>
+    </div>`).join('');
+}
+
+/* ── Templates ── */
+function buildTemplates() {
+  document.getElementById('templates-grid').innerHTML = TH.templates.items.map((t, i) => `
+    <div class="template-card reveal" style="transition-delay:${i*.12}s">
+      <img class="template-img" src="${t.img}" alt="${t.name}"
+        onerror="this.src='https://placehold.co/560x350/2a2a2a/caa05c?text=${encodeURIComponent(t.name+' Template')}'">
+      <div class="template-badge">
+        <div class="template-badge-name">${t.name}</div>
+      </div>
+      <div class="template-overlay">
+        <div class="template-name">${t.name}</div>
+        <a href="${t.demo}" target="_blank" class="btn btn-gold" style="padding:11px 28px;font-size:13px">VIEW DEMO</a>
+      </div>
+    </div>`).join('');
+}
+
+/* ── Pricing ── */
+function buildPricing() {
+  const badgeClass = { Free:'pricing-badge-free', Starter:'pricing-badge-pop', Professional:'pricing-badge-best' };
+  const ctaClass   = { Free:'pricing-cta-outline', Starter:'pricing-cta-white', Professional:'pricing-cta-gold' };
+  document.getElementById('pricing-grid').innerHTML = TH.pricing.plans.map((plan, i) => `
+    <div class="pricing-card ${plan.popular ? 'popular' : ''} reveal" style="transition-delay:${i*.1}s">
+      <span class="pricing-badge ${badgeClass[plan.name] || 'pricing-badge-free'}">${plan.badge}</span>
+      <div class="pricing-name">${plan.name}</div>
+      <div class="pricing-price">${plan.price}</div>
+      <div class="pricing-currency">${plan.currency}</div>
+      <div class="pricing-divider"></div>
+      <div class="pricing-features">
+        ${plan.features.map(f => `
+          <div class="pricing-feat">
+            <div class="pricing-feat-check">✓</div>
+            <span>${f}</span>
+          </div>`).join('')}
+      </div>
+      <a href="${plan.href}" class="pricing-cta ${ctaClass[plan.name] || 'pricing-cta-outline'}">${plan.cta}</a>
+    </div>`).join('');
+}
+
+/* ── Steps ── */
+function buildSteps() {
+  document.getElementById('steps-list').innerHTML = TH.how_to_start.steps.map((s, i) => `
+    <div class="step-row ${i % 2 === 1 ? 'reverse' : ''} reveal">
+      <div class="step-content">
+        <div class="step-num-badge">
+          <div class="step-num">${s.step}</div>
+          <span class="step-label">Step ${s.step}</span>
+        </div>
+        <div class="step-title">${s.title}</div>
+        <div class="step-desc">${s.desc}</div>
+      </div>
+      <div class="step-visual">
+        <div class="step-img">
+          <img src="${s.img}" alt="${s.title}"
+            onerror="this.src='https://placehold.co/400x300/F0E8D5/70533a?text=Step+${s.step}'">
+        </div>
+      </div>
+    </div>`).join('');
+}
+
+/* ── Reviews ── */
+function buildReviews() {
+  document.getElementById('reviews-grid').innerHTML = TH.reviews.items.map((r, i) => `
+    <div class="review-card reveal" style="transition-delay:${i*.1}s">
+      <div class="review-stars">${'★'.repeat(r.rating)}</div>
+      <p class="review-text">"${r.text}"</p>
+      <div class="review-author">
+        <div class="review-avatar">
+          <img src="${r.avatar}" alt="${r.name}"
+            onerror="this.outerHTML='<div class=review-avatar>${r.name.split(' ').map(n=>n[0]).join('')}</div>'">
+        </div>
+        <div>
+          <div class="review-name">${r.name}</div>
+          <div class="review-role">${r.role}, ${r.company}</div>
+        </div>
+      </div>
+    </div>`).join('');
+}
+</script>
+</body>
+</html>

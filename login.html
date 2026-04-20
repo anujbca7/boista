@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Sign In — TwiXHotel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800&family=DM+Sans:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="auth-page">
+  <!-- Visual side -->
+  <div class="auth-visual">
+    <div class="auth-visual-dots"></div>
+    <img class="auth-visual-img" src="assets/img/hero/dashboard.jpg" alt="TwiXHotel Dashboard"
+      onerror="this.src='https://placehold.co/520x360/F0E8D5/70533a?text=Hotel+Dashboard'">
+  </div>
+
+  <!-- Form side -->
+  <div class="auth-form-side">
+    <div class="auth-form-dots"></div>
+    <div class="auth-form-box">
+      <div class="auth-logo">
+        <span class="auth-logo-text">Twi<span class="x">X</span>Hotel</span>
+      </div>
+      <h1 class="auth-title">Sign In to Continue</h1>
+      <p class="auth-sub">Securely manage payments and domains</p>
+
+      <form onsubmit="handleLogin(event)">
+        <div class="auth-field">
+          <label class="auth-label">Username Or Email</label>
+          <input type="text" class="auth-input" id="l-user" placeholder="" required oninput="checkLogin()">
+        </div>
+        <div class="auth-field">
+          <label class="auth-label">Password</label>
+          <div style="position:relative">
+            <input type="password" class="auth-input has-eye" id="l-pw" placeholder="" required oninput="checkLogin()">
+            <button type="button" class="auth-eye" id="l-eye" onclick="togglePw('l-pw','l-eye')">👁️</button>
+          </div>
+        </div>
+        <div class="auth-row">
+          <label><input type="checkbox"> Remember me</label>
+          <a href="forgot-password.html" class="auth-forgot">Forgot Password?</a>
+        </div>
+        <button type="submit" class="auth-submit" id="login-btn">Sign In</button>
+      </form>
+
+      <div class="auth-footer">
+        Don't have an account? <a href="register.html">Sign Up</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="data/data.js"></script>
+<script src="js/main.js"></script>
+<script>
+// Don't render navbar/footer on auth pages
+function renderNavbar(){}
+function renderNewsletter(){}
+function renderFooter(){}
+
+function checkLogin(){}
+function handleLogin(e) {
+  e.preventDefault();
+  const btn = document.getElementById('login-btn');
+  btn.textContent = 'Signing in...'; btn.disabled = true;
+  setTimeout(() => {
+    btn.textContent = '✓ Success!';
+    setTimeout(() => { btn.textContent = 'Sign In'; btn.disabled = false; }, 2000);
+  }, 1000);
+}
+</script>
+</body>
+</html>

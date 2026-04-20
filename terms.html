@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Terms of Service — TwiXHotel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800&family=DM+Sans:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="policy-page">
+  <div id="navbar-placeholder"></div>
+  <div class="policy-breadcrumb">
+    <div class="container">
+      <div class="breadcrumb-inner">
+        <a href="index.html">Home</a>
+        <span>/ Terms of Service</span>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="policy-content">
+      <div style="font-family:'Playfair Display',serif;font-size:clamp(28px,4vw,44px);font-weight:700;color:var(--text-dark);margin-bottom:8px">Terms of Service</div>
+      <div style="width:52px;height:3px;background:linear-gradient(90deg,var(--brown-dark),var(--gold));border-radius:2px;margin:12px 0 32px"></div>
+      <div id="terms-content"></div>
+    </div>
+  </div>
+  <div id="newsletter-placeholder"></div>
+  <div id="footer-placeholder"></div>
+</div>
+<script src="data/data.js"></script>
+<script src="js/main.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+  renderPolicyPage(TH.terms,'terms-content');
+  setTimeout(initReveal,60);
+});
+</script>
+</body>
+</html>
